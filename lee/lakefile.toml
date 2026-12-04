@@ -1,0 +1,70 @@
+name = "lee"
+defaultTargets = ["ReleaseModel", "Idealization", "Refinement"]
+moreLeanArgs = ["--trust=0", "-DwarningAsError=true"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "ActorCoalgebra"
+roots = ["ActorBisimulation", "ActorCoalgebra", "MealyHom", "PartialIteration", "PartialBekic", "PartialFeedback",
+  "SettlementEffects", "SettlementOutcome"]
+
+[[lean_lib]]
+name = "ReleaseModel"
+srcDir = "v0.4.1"
+roots = ["Model", "SpendBinding", "ActorMathlib", "WorkStackCore", "FlatWorkStack", "FlatSplitCursor",
+  "TaggedMachine", "TaggedWhole", "TaggedPublic", "TaggedPublicControl", "TaggedPublicIndex", "TaggedPrivate", "TaggedPrivateFrames", "TaggedChecks",
+  "SettlementAtomicityApply", "SettlementAtomicity", "SettlementAtomicityExamples",
+  "SettlementSpend", "SettlementSpendExamples", "NativeLedgerBalance", "ReplaySettlement", "ReplaySettlementFees", "ReplaySettlementThreshold",
+  "PublicationIdentity", "PublicationIdentityExamples", "NativeCreditWire", "NativeTransferIssue",
+  "NativeClaimJournal", "MixedNative", "MixedNativeSettlement", "MixedNativeExamples"]
+
+[[lean_lib]]
+name = "Refinement"
+srcDir = "v0.4.1"
+roots = ["Refinement", "FlatRefinementCore", "FlatWholeAgreement", "FlatPlayPartition", "FlatRefinement",
+  "FlatOrigins", "FlatSplitGuest", "FlatSplitPrivate", "FlatSplitReplay", "FlatSplitAgreement",
+  "FlatSplitChecks", "FlatFootprint", "SettlementNativeFee", "PublicationAlignment", "NativePublicationClaim",
+  "TaggedPublicScan", "TaggedPublicAgreement", "TaggedPrivateTurns", "TaggedPrivateAgreement", "TaggedModeAgreement",
+  "IdealReplayAgreementCore", "IdealReplayAgreementControl", "IdealReplayAgreementIndex", "IdealReplayAgreementWire",
+  "IdealReplayAgreementExamples",
+  "PreparedSettlementOutput", "PreparedSettlement", "PreparedSettlementFee",
+  "SettlementAtHead", "SettlementAtHeadExamples", "PreparedAccount", "PreparedAccountExamples",
+  "PreparedReplayCharge", "PreparedWireComposition", "PreparedInvalidation", "PreparedInvalidationExamples",
+  "PreparedCollection", "PreparedLedger", "PreparedLedgerSpend",
+  "PublicLedgerApply", "PublicLedgerControls", "PublicLedgerSelection", "PublicLedgerHistory",
+  "PublicLedgerHistoryExamples", "PublicLedgerReceipts", "PublicLedgerObservability",
+  "ResourceLedgerInputs", "ResourceLedgerApplication", "ResourceLedgerEffects", "ResourceLedgerChecksAgreement",
+  "ResourceLedgerEligibility", "ResourceLedgerHistory", "ResourceLedgerExamples",
+  "PaymentHistoryPreparation", "PaymentHistory", "PaymentSpendOpenings", "LedgerCoalgebra",
+  "NativePublicationExamples", "NativePublicationRefinement", "PrivateAccountHistory",
+  "MixedNativeRefinementAlignment", "MixedNativeRefinementPublic", "MixedNativeRefinement",
+  "MixedNativeRefinementExamples", "PrivateAccountHistoryExamples",
+  "PreparedCollectionOpening", "PreparedCollectionOpeningExamples", "SignedLedger", "SignedLedgerExamples"]
+
+[[lean_lib]]
+name = "Idealization"
+roots = ["Idealization", "IdealPending", "LocalTermination", "ComponentCore",
+  "ComponentSaturation", "ComponentInteraction", "ComponentMachine", "ComponentWhole", "ComponentSession", "ComponentClosed",
+  "ComponentPartition", "ComponentExamples", "OracleFrames", "OracleFuel",
+  "ComponentOracleAdapter", "ComponentOracle", "ComponentOracleExamples",
+  "ComponentMorphism", "ComponentSaturationHom", "ComponentReplacement", "ComponentAddressed", "ComponentBehavior",
+  "ComponentReplacementExamples", "ComponentRouting", "ComponentGrouping", "ComponentRoutingObservation", "ComponentRoutedLEE",
+  "ComponentRoutedWhole", "ComponentRoutedFusion", "ComponentRoutedAgreement", "ComponentRoutedProjection",
+  "ComponentAssociativity", "ComponentAssociativityExamples", "ComponentCallerExample", "ComponentLocality",
+  "ComponentLocalityExamples", "ComponentStability", "ComponentStabilityExamples",
+  "ComponentMonoidal", "ComponentMonoidalExamples", "ComponentMonoidalCoherence",
+  "ComponentBekic", "ComponentBekicExamples",
+  "ComponentWireOrigin", "ComponentWireAttempt", "ComponentWireAttemptPlays", "ComponentWireAttemptExamples",
+  "ComponentWireScript", "ComponentWireScriptAgreement", "ComponentWireScriptExamples",
+  "ComponentInvalidation", "ComponentPreparedFee", "ComponentHistory", "ComponentCoalgebra",
+  "ComponentPublicLedger", "ComponentResourceLedger", "ComponentResourceChecks", "ComponentPublicLedgerExamples",
+  "ComponentSettlement", "ComponentSettlementBranches", "ComponentSettlementExamples", "ComponentReceiptMonoid",
+  "SettlementValue", "SettlementValueFees", "SettlementValueExamples", "SettlementDelivery",
+  "SettlementPrivacy", "SettlementPrivacyBatch", "SettlementPrivacyBatchCoupling", "SettlementPrivacyBatchExamples",
+  "SettlementPrivacyProbability", "SettlementPrivacyProbabilityExamples",
+  "PublicationInventory", "PublicationInventoryExamples", "PrivateAccountHistoryValue",
+  "ComponentAuthentication"]
